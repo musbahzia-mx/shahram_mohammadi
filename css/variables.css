@@ -1,0 +1,10 @@
+:root {
+  --color-dark: #0f172a;
+  --color-accent-blue: #06b6d4;
+  --color-accent-gold: #f59e0b;
+  --color-light: #f9fafb;
+
+  --font-title: 'Poppins', sans-serif;
+  --font-subtitle: 'Inter', sans-serif;
+  --font-body: 'Roboto', sans-serif;
+}
